@@ -1,0 +1,16 @@
+@forward 'breakpoints';
+@use 'breakpoints' as *;
+
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@mixin section-padding($block: 0rem) {
+    padding: $block 12rem;
+
+    @include respond('lg') { padding: $block 6rem; }
+    @include respond('md') { padding: $block 2rem; }
+    @include respond('sm') { padding: $block 1.25rem; }
+}

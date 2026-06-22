@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irvin Hansen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-left">
+            <img src="./assets/logo.png" alt="Logo" class="logo">
+            Irvin Hansen
+        </div>
+        <div class="nav-mid">
+            <span><a href="#about" style="text-decoration: none;color: inherit; ">About</a></span>
+            <span><a href="#skills" style="text-decoration: none;color: inherit; ">Skills</a></span>
+            <span><a href="#projects" style="text-decoration: none;color: inherit; ">Projects</a></span>
+            <span><a href="#experience" style="text-decoration: none; color: inherit; ">Experience</a></span>
+            <span><a href="#contact" style="text-decoration: none; color: inherit;">Contact</a></span>
+        </div>
+        <a href="mailto:irvinh145@gmail.com" class="btn-primary">Contact</a>
+    </nav>
+    <section id="about" class="hero">
+        <div class="hero-left">
+            <span class="hero-role">Irvin Hansen - Full-Stack Engineer</span>
+            <div class="hero-main-text">
+                <h1 class="hero-big">I build scalable software that goes brr..</h1>
+
+            </div>
+            <p>I'm a full-stack engineer with passion of solving real world
+                problems specializing in performance optimization and system
+                design till pixel perfect.</p>
+
+        </div>
+        <div class="hero-right">
+            <div class="code-container">
+                <div class="code-box">
+                    <div class="code-box-header">
+                        <div class="window-controls">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-amber"></span>
+                            <span class="dot dot-green"></span>
+                        </div>
+                        <span class="file-name">engineer.ts</span>
+                    </div>
+                    <pre class="code-content"><code><span class="c">// always shipping</span>
+<span class="kw">const</span> engineer = {
+  <span class="key">name:</span>     <span class="str">'Irvin Hansen'</span>,
+  <span class="key">role:</span>     <span class="str">'Full-Stack Engineer'</span>,
+  <span class="key">stack:</span>    [<span class="str">'TypeScript'</span>, <span class="str">'React'</span>, <span class="str">'Node'</span>, <span class="str">'Go'</span>],
+  <span class="key">shipping:</span> <span class="bool">true</span>,
+};
+
+<span class="kw">export</span> <span class="kw">default</span> engineer;</code></pre>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section id="skills" class="skills">
+        <h1>Skills & tools</h1>
+        <p>The stack I reach for most. I optimise for boring, well-understood tools and reach for the new stuff when it
+            earns its place.</p>
+        <div class="skill-category">
+            <div class="card">
+                <span>LANGUAGES</span>
+                <div class="card-items">
+                    <div class="card-item">TypeScript</div>
+                    <div class="card-item">JavaScript</div>
+                    <div class="card-item">Go</div>
+                    <div class="card-item">Rust</div>
+                    <div class="card-item">Python</div>
+                    <div class="card-item">SQL</div>
+                </div>
+            </div>
+            <div class="card">
+                <span>FRONTEND</span>
+                <div class="card-items">
+                    <div class="card-item">React</div>
+                    <div class="card-item">Next.js</div>
+                    <div class="card-item">Vue</div>
+                    <div class="card-item">Tailwind</div>
+                    <div class="card-item">SCSS</div>
+                    <div class="card-item">Framer Motion</div>
+                </div>
+            </div>
+            <div class="card">
+                <span>BACKEND</span>
+                <div class="card-items">
+                    <div class="card-item">Node.js</div>
+                    <div class="card-item">Express</div>
+                    <div class="card-item">gRPC</div>
+                    <div class="card-item">GraphQL</div>
+                    <div class="card-item">REST</div>
+                    <div class="card-item">WebSockets</div>
+                </div>
+            </div>
+            <div class="card">
+                <span>INFRA & DEVOPS</span>
+                <div class="card-items">
+                    <div class="card-item">Docker</div>
+                    <div class="card-item">Kubernetes</div>
+                    <div class="card-item">AWS</div>
+                    <div class="card-item">Terraform</div>
+                    <div class="card-item">Postgres</div>
+                    <div class="card-item">Redis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <h1>Projects</h1>
+        <p>Some of the projects I've worked on. I enjoy building things that are useful, performant, and scalable.</p>
+        <div class="project-cards">
+            <div class="project-card">
+
+                <img src="./assets/aijanitor.PNG" class="card-image" alt="Project 1 screenshot">
+
+                <h2>AI Janitor</h2>
+                <p>AI Janitor is a web application that uses OpenAI's GPT-4 API to analyze and clean up text data.</p>
+                <div class="card-skills">
+                    <span class="card-skill-item">Next.js</span>
+                    <span class="card-skill-item">Typescript + Tailwind</span>
+                    <span class="card-skill-item">tRPC</span>
+                    <span class="card-skill-item">OpenAI</span>
+                    <span class="card-skill-item">PostgreSQL</span>
+                </div>
+
+            </div>
+            <div class="project-card">
+
+                <img src="./assets/airclone.PNG" class="card-image" alt="Project 1 screenshot">
+
+                <h2>AirTable Clone</h2>
+                <p>A Clone of the website AirTable where it is able to create bases, tables, and add rows to the tables.
+                    Able to render 1M+ rows with no lag.</p>
+                <div class="card-skills">
+                    <span class="card-skill-item">Next.js</span>
+                    <span class="card-skill-item">Typescript + Tailwind</span>
+                    <span class="card-skill-item">tRPC</span>
+                    <span class="card-skill-item">PostgreSQL</span>
+                </div>
+
+            </div>
+            <div class="project-card">
+
+                <img src="./assets/bb.PNG" class="card-image" alt="Project 1 screenshot">
+
+                <h2>Budget Buddy</h2>
+                <p>BudgetBuddy is a comprehensive personal finance management application that helps users track
+                    expenses, manage budgets, and gain insights.</p>
+                <div class="card-skills">
+                    <span class="card-skill-item">React Native</span>
+                    <span class="card-skill-item">Python</span>
+                    <span class="card-skill-item">Docker</span>
+                    <span class="card-skill-item">MongoDB</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="experience" class="experience">
+        <div class="experience-head">
+            <h1>Experience</h1>
+        </div>
+        <div class="timeline">
+            <!--TODO: Nology timeline points-->
+            <div class="timeline-item">
+                <span class="timeline-date">June 2026 — Present</span>
+                <h2 class="timeline-role">Tech Consultant <span class="timeline-company">· _nology</span></h2>
+                <ul class="timeline-points">
+                    <li>TODO</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-date">May 2026 — Present</span>
+                <h2 class="timeline-role">AI Engineer <span class="timeline-company">· TakumiVision</span></h2>
+                <ul class="timeline-points">
+                    <li>Developed and maintained a in-house data annotation tool increasing efficiency by 40%.</li>
+                    <li>Developed a AI depth model for camera calibration.</li>
+                    <li>Collaborated with cross-functional teams to define and implement machine learning pipelines.
+                    </li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-date">Aug 2025 — Nov 2026</span>
+                <h2 class="timeline-role">Backend Engineer <span class="timeline-company">· Webschool</span></h2>
+                <ul class="timeline-points">
+                    <li>Lead a team of backend engineers in the end-to-end design, development, and deployment of a
+                        high-performance API in Rust for the innovative &apos;bioscope&apos; feature.</li>
+                    <li>Designed a scalable backend system to seamlessly integrate external microscopes with the core
+                        learning
+                        platform, enabling real-time capture and storage.</li>
+                    <li>Engineered a real-time, bidirectional communication layer using WebSockets to ensure low-latency
+                        data
+                        transfer between student-operated microscopes and the central Rust API.</li>
+                </ul>
+            </div>
+            <div class="timeline-item">
+                <span class="timeline-date">June 2025 — Sept 2025</span>
+                <h2 class="timeline-role">Full-Stack Developer <span class="timeline-company">· Challenz</span></h2>
+                <ul class="timeline-points">
+                    <li>Resolved a critical 3-month production bug causing video playback failures on Android devices
+                        over 4G
+                        networks, unblocking the mobile team and restoring feature reliability.</li>
+                    <li>Designed caching pipeline that improved API response times by 28% across 20k+ daily requests
+                    </li>
+                    <li>Designed the end-to-end video processing pipeline, ensuring high-quality, optimal viewing
+                        experiences for
+                        thousands of mobile users globally</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <span class="contact-label">LET'S TALK</span>
+        <h1>Let's build something<br>great.</h1>
+        <p>I'm open to software roles and the occasional<br>consulting project. The fastest way to reach me is email.
+        </p>
+        <div class="contact-buttons">
+            <a href="mailto:irvinh145@gmail.com" class="btn-primary">irvinh145@gmail.com</a>
+        </div>
+        <div class="contact-links">
+            <a href="https://github.com/Th1f">GitHub ↗</a>
+            <a href="www.linkedin.com/in/irvinh145">LinkedIn ↗</a>
+        </div>
+    </section>
+
+    <footer>
+        <span>© 2026 Irvin Hansen</span>
+    </footer>
+
+</body>
+
+</html>

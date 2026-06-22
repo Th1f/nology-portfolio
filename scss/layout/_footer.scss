@@ -1,0 +1,26 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+footer {
+    @include section-padding(1.5rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: $bg-2;
+    border-top: 1px solid $line-2;
+    font-size: 0.8rem;
+    color: $faint;
+    font-family: $font-mono;
+
+    a {
+        color: $faint;
+        text-decoration: none;
+        &:hover { color: $text; }
+    }
+
+    @include respond('sm') {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+}

@@ -1,0 +1,36 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.skills {
+    @include section-padding(4rem);
+    display: flex;
+    background-color: $bg-2;
+    flex-direction: column;
+    gap: 2rem;
+
+    h1 {
+        font-family: $font-display;
+        font-size: 1.75rem;
+        font-weight: 600;
+        color: $text;
+    }
+
+    p {
+        width: 50%;
+        color: $dim;
+        margin-top: -1rem;
+
+        @include respond('md') {
+            width: 100%;
+        }
+    }
+
+    .skill-category {
+        display: flex;
+        gap: 1.25rem;
+
+        @include respond('md') {
+            flex-direction: column;
+        }
+    }
+}

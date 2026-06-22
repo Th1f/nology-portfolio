@@ -1,0 +1,71 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.contact {
+    @include section-padding(8rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+    background-color: $bg;
+    position: relative;
+    overflow: hidden;
+
+    &::after {
+        content: '';
+        position: absolute;
+        bottom: -60px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        height: 320px;
+        background: radial-gradient(ellipse, rgba(194, 80, 46, 0.18), transparent 70%);
+        pointer-events: none;
+    }
+
+    .contact-label {
+        color: $accent;
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+        font-family: $font-mono;
+    }
+
+    h1 {
+        font-family: $font-display;
+        font-size: 4.5rem;
+        font-weight: 700;
+        color: $text;
+        line-height: 1.1;
+
+        @include respond('md') { font-size: 3rem; }
+        @include respond('sm') { font-size: 2.25rem; }
+    }
+
+    p {
+        color: $dim;
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    .contact-buttons {
+        display: flex;
+        gap: 1rem;
+        margin-top: 0.5rem;
+    }
+
+    .contact-links {
+        display: flex;
+        gap: 2rem;
+        margin-top: 0.5rem;
+
+        a {
+            color: $dim;
+            text-decoration: none;
+            font-size: 0.9rem;
+            &:hover { color: $text; }
+        }
+    }
+}
